@@ -93,9 +93,6 @@ This will generate a `.exe` file in the `dist/` folder. Note:
 
 GetTrade uses public data from FINRA’s [Fixed Income Data Center](https://www.finra.org/finra-data/fixed-income), which provides trade history and bond market activity.
 
-
-¡Esooo, Shayla! 👀 Entonces vamos a dejar tu manual con ese tono narrativo tuyo, pero bien pulido para que combine con tus imágenes. Aquí va la versión final, con tus capturas en mente:
-
 ---
 
 ## 📘 User Manual
